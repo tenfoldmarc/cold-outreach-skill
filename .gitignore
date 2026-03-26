@@ -1,0 +1,5 @@
+config.json
+email-voice.md
+*.log
+.DS_Store
+node_modules/
